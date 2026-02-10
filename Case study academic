@@ -1,0 +1,22 @@
+class Person {
+    String name;
+    Person(String n){ name = n; }
+}
+
+class Student extends Person {
+    int roll;
+    Student(String n, int r){ super(n); roll = r; }
+}
+
+class Graduate extends Student {
+    String degree;
+    Graduate(String n, int r, String d){ super(n, r); degree = d; }
+    void display(){ System.out.println(name + " " + roll + " " + degree); }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Graduate g = new Graduate("Alice", 101, "MSc");
+        g.display();
+    }
+}
